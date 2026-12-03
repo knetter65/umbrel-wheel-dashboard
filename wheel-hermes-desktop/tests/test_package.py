@@ -14,11 +14,11 @@ MANIFEST = (ROOT / "umbrel-app.yml").read_text()
 class PackageContractTests(unittest.TestCase):
     def test_app_id_and_version(self) -> None:
         self.assertIn("\nid: wheel-hermes-desktop\n", MANIFEST)
-        self.assertIn('version: "0.1.5"', MANIFEST)
+        self.assertIn('version: "0.1.6"', MANIFEST)
 
     def test_serve_uses_pinned_hermes_image(self) -> None:
         self.assertIn(
-            "ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.5@sha256:16d0aeb93e0289de7050cf5de2d405aeaa0083d94794309d8fefe1d4ff548734",
+            "ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.5-2@sha256:09c53eb0c547e31cce0757eeb4bb4bf489e0ff93da5d6af3b1aaa3b9cb6252a4",
             COMPOSE,
         )
 

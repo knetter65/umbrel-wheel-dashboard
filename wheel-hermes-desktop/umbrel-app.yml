@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Hermes Desktop Bridge
-version: "0.1.5"
+version: "0.1.6"
 tagline: Private Tailscale backend for Hermes Desktop
 description: >-
   A companion backend that runs hermes serve independently of the official
@@ -20,7 +20,7 @@ port: 19120
 icon: icon.png
 gallery: []
 releaseNotes: >-
-  Updates the companion runtime to the official Hermes Agent 0.23.5 Umbrel
+  Aligns the companion with the official Hermes Agent 0.23.5-patch.1 Umbrel
   image. Private listener settings, the permanent port, and narrow mounts are
   unchanged.
 path: ""
