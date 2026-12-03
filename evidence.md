@@ -3,6 +3,6 @@
 - Result: **FAIL**
 - Failure code: `UPSTREAM_LOG_POLICY_MATCH`
 - Repository: `knetter65/umbrel-wheel-dashboard`
-- Upstream run: `46618362596`
-- Commit: `07dec3605bffc9106e2fa166170c9df50b7c8447`
+- Upstream run: `47136572360`
+- Commit: `991f5e3465d63dd78a602b14b73008c86068306a`
 - Evidence is sanitized; no raw log or matched content is included.
